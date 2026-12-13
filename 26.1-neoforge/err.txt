@@ -1,0 +1,6 @@
+[build] 26.1 / NeoForge 26.1.2.130，源文件 138 个，classpath 115 项
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+[build] 产物：C:\Users\Administrator\Desktop\Xiaolizis Launcher v1.4.1\ports\26.1-neoforge\build\xiaolizi-practical-mod-1.4.1-mc26.1.jar
