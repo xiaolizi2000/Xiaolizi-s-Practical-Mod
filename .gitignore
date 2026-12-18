@@ -1,0 +1,27 @@
+# 构建产物
+build/
+.gradle/
+out/
+target/
+bin/
+*.class
+
+# 归档产物
+dist/
+mods/
+
+# NeoForge 编译基座
+_nf_cache/
+
+# 运行与调试
+run/
+logs/
+crash-reports/
+*.log
+*.xl-bak
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
